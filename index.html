@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Convertidor de Divisas</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+     <div class="contenedor">
+        <h1>Convertidor de Divisas</h1>
+        <div>
+            <input type="number" id="monto">
+            <select id="de">
+                <option value="JPY">Yen Japonés (¥)</option>
+                <option value="KRW">Won surcoreano (₩)</option>
+                <option value="USD">Dólar estadounidense (USD)</option>
+                <option value="EUR">Euro (EUR)</option>
+                <option value="MXN">Peso mexicano (MXN)</option>
+            </select>
+        </div>
+        <div>
+            <select id="a">
+                <option value="JPY">Yen Japonés (¥)</option>
+                <option value="KRW">Won surcoreano (₩)</option>
+                <option value="EUR">Euro (€)</option>
+                <option value="USD">Dólar Estadounidense ($)</option>
+                <option value="MXN">Peso mexicano (MXN)</option>
+            </select>
+            <button onclick="convertidor()">Convertir</button>
+        </div>
+        <p>Resultado: <strong id="res"></strong></p>
+    </div>
+
+    <button id="btn"><a href="index2.html">Calculadora IMC</a></button>
+
+    
+    <script src="js/miscript.js"></script> 
+</body>
+</html>
